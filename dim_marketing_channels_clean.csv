@@ -1,0 +1,11 @@
+channel_id,channel_name,channel_type,primary_objective,adstock_halflife_weeks
+CH001,Meta Ads,Digital,Performance,1.5
+CH002,Google Search,Digital,Performance,1.0
+CH003,YouTube Ads,Digital,Brand Awareness,2.0
+CH004,Quick-Commerce Ads (Blinkit),Digital,Performance,1.0
+CH005,Instamart Ads,Digital,Performance,1.0
+CH006,TV Commercials (National),Traditional,Brand Awareness,4.0
+CH007,TV Commercials (Regional),Traditional,Brand Awareness,3.5
+CH008,Print Media (Times of India),Traditional,Brand Awareness,3.0
+CH009,OOH (Metro City Hoardings),Traditional,Brand Awareness,2.5
+CH010,In-store Branding (BTL),Offline Trade,Footfall,2.0

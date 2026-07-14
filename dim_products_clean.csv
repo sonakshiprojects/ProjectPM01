@@ -1,0 +1,51 @@
+product_id,product_name,category,subcategory,brand_tier,launch_date
+PROD001,Shampoo Plus,Personal Care,Shampoo,Mass,2022-05-10
+PROD002,Face Wash Pro,Personal Care,Face Wash,Premium,2022-11-10
+PROD003,Body Lotion Pro,Personal Care,Body Lotion,Premium,2021-04-11
+PROD004,Deodorant Pro,Personal Care,Deodorant,Premium,2020-03-28
+PROD005,Sunscreen Plus,Personal Care,Sunscreen,Mass,2022-05-21
+PROD006,Hair Oil Plus,Personal Care,Hair Oil,Mass,2022-02-08
+PROD007,Toothpaste Plus,Personal Care,Toothpaste,Mass,2022-03-16
+PROD008,Lip Balm Pro,Personal Care,Lip Balm,Premium,2022-08-13
+PROD009,Face Serum Pro,Personal Care,Face Serum,Premium,2021-04-04
+PROD010,Hand Cream Plus,Personal Care,Hand Cream,Mass,2020-09-09
+PROD011,Instant Noodles Plus,Packaged Foods,Instant Noodles,Mass,2021-04-19
+PROD012,Oats Plus,Packaged Foods,Oats,Mass,2021-11-30
+PROD013,Biscuits Plus,Packaged Foods,Biscuits,Mass,2020-07-08
+PROD014,Protein Bar Pro,Packaged Foods,Protein Bar,Premium,2022-08-15
+PROD015,Chips Pro,Packaged Foods,Chips,Premium,2022-04-11
+PROD016,Fruit Juice Plus,Packaged Foods,Fruit Juice,Mass,2021-10-08
+PROD017,Green Tea Pro,Packaged Foods,Green Tea,Premium,2020-06-15
+PROD018,Peanut Butter Pro,Packaged Foods,Peanut Butter,Premium,2021-08-23
+PROD019,Breakfast Cereal Lite,Packaged Foods,Breakfast Cereal,Economy,2020-08-29
+PROD020,Energy Drink Plus,Packaged Foods,Energy Drink,Mass,2021-07-18
+PROD021,Bluetooth Speaker Pro,Home Electronics,Bluetooth Speaker,Premium,2020-04-01
+PROD022,TWS Earbuds Plus,Home Electronics,TWS Earbuds,Mass,2021-05-23
+PROD023,Smart Watch Lite,Home Electronics,Smart Watch,Economy,2020-02-04
+PROD024,Portable Charger Lite,Home Electronics,Portable Charger,Economy,2022-10-22
+PROD025,LED Strip Plus,Home Electronics,LED Strip,Mass,2021-07-19
+PROD026,USB Hub Plus,Home Electronics,USB Hub,Mass,2021-12-03
+PROD027,Webcam Lite,Home Electronics,Webcam,Economy,2020-06-10
+PROD028,Laptop Stand Plus,Home Electronics,Laptop Stand,Mass,2022-09-22
+PROD029,Desk Fan Plus,Home Electronics,Desk Fan,Mass,2022-03-26
+PROD030,Smart Bulb Plus,Home Electronics,Smart Bulb,Mass,2022-10-13
+PROD031,Dishwash Liquid Lite,Home Care,Dishwash Liquid,Economy,2021-12-20
+PROD032,Floor Cleaner Plus,Home Care,Floor Cleaner,Mass,2022-05-28
+PROD033,Air Freshener Lite,Home Care,Air Freshener,Economy,2020-08-04
+PROD034,Laundry Detergent Plus,Home Care,Laundry Detergent,Mass,2021-01-14
+PROD035,Toilet Cleaner Plus,Home Care,Toilet Cleaner,Mass,2020-01-15
+PROD036,Glass Cleaner Pro,Home Care,Glass Cleaner,Premium,2021-06-04
+PROD037,Fabric Softener Lite,Home Care,Fabric Softener,Economy,2021-10-09
+PROD038,Bug Repellent Pro,Home Care,Bug Repellent,Premium,2021-08-15
+PROD039,Multi-surface Wipe Plus,Home Care,Multi-surface Wipe,Mass,2021-02-22
+PROD040,Drain Unblocker Lite,Home Care,Drain Unblocker,Economy,2020-08-18
+PROD041,Baby Wipes Plus,Baby & Wellness,Baby Wipes,Mass,2022-11-17
+PROD042,Vitamin D Drops Lite,Baby & Wellness,Vitamin D Drops,Economy,2022-02-18
+PROD043,Protein Supplement Plus,Baby & Wellness,Protein Supplement,Mass,2022-12-07
+PROD044,Hand Sanitiser Plus,Baby & Wellness,Hand Sanitiser,Mass,2022-03-15
+PROD045,Prenatal Vitamins Plus,Baby & Wellness,Prenatal Vitamins,Mass,2021-12-26
+PROD046,Multivitamin Gummies Lite,Baby & Wellness,Multivitamin Gummies,Economy,2022-08-18
+PROD047,Sleep Aid Spray Plus,Baby & Wellness,Sleep Aid Spray,Mass,2021-10-04
+PROD048,Immunity Booster Lite,Baby & Wellness,Immunity Booster,Economy,2021-05-17
+PROD049,Collagen Powder Lite,Baby & Wellness,Collagen Powder,Economy,2022-05-20
+PROD050,Probiotic Capsules Pro,Baby & Wellness,Probiotic Capsules,Premium,2020-07-25

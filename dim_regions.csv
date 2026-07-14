@@ -1,0 +1,5 @@
+region_id,zone,major_hub_city,regional_tier1_population_share
+REG001,North,Delhi NCR,0.31
+REG002,South,Bengaluru,0.26
+REG003,East,Kolkata,0.19
+REG004,West,Mumbai,0.24

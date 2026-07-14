@@ -1,0 +1,11 @@
+channel_id,channel_name,channel_type,primary_objective
+CH001,Meta Ads,Digital,Performance
+CH002,Google Search,Digital,Performance
+CH003,YouTube Ads,Digital,Brand Awareness
+CH004,Quick-Commerce Ads (Blinkit),Digital,Performance
+CH005,Instamart Ads,Digital,Performance
+CH006,TV Commercials (National),Traditional,Brand Awareness
+CH007,TV Commercials (Regional),Traditional,Brand Awareness
+CH008,Print Media (Times of India),Traditional,Brand Awareness
+CH009,OOH (Metro City Hoardings),Traditional,Brand Awareness
+CH010,In-store Branding (BTL),Offline Trade,Footfall
