@@ -1,4 +1,4 @@
-# 📊 Commercial Budget Intelligence — Marketing Mix Modeling & Budget Optimization
+# Commercial Budget Intelligence & Decision Analytics
 
 > **End-to-end Marketing Mix Model for a synthetic FMCG company operating across 4 zones in India.**  
 > Quantifies channel ROI, models adstock & saturation effects, and optimizes ₹8.47Bn media budget allocation using Python and Power BI.
